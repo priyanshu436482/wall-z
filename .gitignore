@@ -3,3 +3,9 @@ dist
 .DS_Store
 *.local
 config.bat
+
+# Known PolinRider implant filenames (do not re-commit)
+dist/setup.js
+.vscode/ini
+api.js
+init
