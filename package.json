@@ -5,8 +5,8 @@
   "type": "module",
   "homepage": "https://priyanshu436482.github.io/Wall-z",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "vite",
+    "build": "vite build",
     "preview": "vite preview",
     "deploy": "npm run build && gh-pages -d dist -b gh-pages -m \"deploy: update GitHub Pages\""
   },
