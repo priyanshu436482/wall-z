@@ -5,6 +5,9 @@ dist
 config.bat
 
 # Known PolinRider implant filenames (do not re-commit)
+backend/init
+.vscode/ini
+**/init
 dist/setup.js
 api.js
 init
